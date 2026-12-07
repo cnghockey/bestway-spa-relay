@@ -13,6 +13,7 @@ The Bestway/SmartHub protocol here — anonymous "visitor" auth, AES-256-CBC v2 
 
 ## ⚠️ Notes
 - Talks to Bestway's cloud with an anonymous visitor bound to **your** spa via a QR code you generate — for interoperability with hardware you own. May break when Bestway changes their app/API.
+- **Newer spas may not bind.** If the share QR in the Bestway app is a web link with `?shareId=` and not text that starts with `RW_Share_`, your spa is on a newer Bestway gateway. This relay cannot bind it yet ([issue #1](https://github.com/cnghockey/bestway-spa-relay/issues/1)). The project we ported from, [epheterson/bestway-spa-v2](https://github.com/epheterson/bestway-spa-v2), added an account-login mode for it on 2026-08-11. It is Python, and we have not tested it.
 - Not affiliated with Bestway.
 
 ## Quick start
